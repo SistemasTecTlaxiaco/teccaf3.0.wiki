@@ -3,7 +3,7 @@ Welcome to the Festividad3.0 wiki!
 
 # Proyecto Final
 ----------------
-## [Introduccion.] (https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Introduccion.)
+## [Introduccion](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Introduccion.)
 ## [Portada ](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Portada)
 ## [Índice]()
 ## [Lista de Figuras]()
