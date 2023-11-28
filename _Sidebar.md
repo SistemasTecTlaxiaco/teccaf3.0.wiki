@@ -9,4 +9,4 @@ Welcome to the Festividad3.0 wiki!
 ## [Lista de Figuras]()
 ## [Lista de Tablas]()
 ## [Introducción ]()
-## [Participantes del proyecto ]()
+## [Participantes del proyecto ](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Participantes-del-proyecto)
