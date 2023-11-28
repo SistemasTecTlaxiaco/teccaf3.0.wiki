@@ -9,3 +9,4 @@ Welcome to the Festividad3.0 wiki!
 ## [Lista de Figuras]()
 ## [Lista de Tablas]()
 ## [Introducción ]()
+## [Participantes del proyecto ]()
