@@ -16,7 +16,7 @@ Welcome to the Festividad3.0 wiki!
 ## [11. Contrato de Lanzamiento de Equipo de Desarrollo]()
 ## [12. Catálogo de requisitos del sistema]()
 ## [13. Requisitos de almacenamiento de información](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Requisito-de-informaci%C3%B3n-de-almacenamiento)
-## [14. Requisitos funcionales]()
+## [14. Requisitos funcionales](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Requisitos-funcionales)
 ## [15. Diagrama de caso de uso]()
 ## [16. Definición de actores]()
 ## [17. Casos de uso del sistema]()
