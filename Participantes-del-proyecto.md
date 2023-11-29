@@ -2,5 +2,5 @@
 | ------------- | ------------- |
  |@Germanvasquez | Lider del Proyecto :+1:
   |@Gregorio012|Programador y Analista :computer: :question:
-  |@Valentiin01 | Tester :mag:
+  |@Valentiin01 | Tester y diseñador :mag:
 
