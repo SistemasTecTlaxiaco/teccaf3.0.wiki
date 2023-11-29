@@ -20,7 +20,7 @@ Welcome to the Festividad3.0 wiki!
 ## [15. Diagrama de caso de uso]()
 ## [16. Definición de actores]()
 ## [17. Casos de uso del sistema]()
-## [18. Requisitos no funcionales]()
+## [18. Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Requisitos-no-funcionales)
 ## [19. Matriz de rastreabilidad objetivos/requisitos]()
 ## [20. RoadMap](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/RoadMap)
 ## [21. Plan de calidad]()
