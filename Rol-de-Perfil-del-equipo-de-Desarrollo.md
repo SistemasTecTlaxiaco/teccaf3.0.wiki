@@ -1,1 +1,3 @@
-![image](https://github.com/SistemasTecTlaxiaco/teccaf3.0/assets/71907723/594bbe2e-ec64-4c06-b0a7-b16854409d72)
+
+![image](https://github.com/SistemasTecTlaxiaco/teccaf3.0/assets/71907723/39169f45-f3e6-4755-b5b3-2be862c27b0d)
+
