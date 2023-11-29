@@ -1,0 +1,3 @@
+TECCAFT busca ser un proyecto de alta calidad, que ayude a las cafeterías de los planteles educativos a ser mas innovador, por medio de compras online, hacer que estudiantes se sientan cómodos y vean que es fácil de usar, desde poder ordenar desde sus salones de clases sin la necesidad de tener que hacer un traslado de sus salones a la ubicación de la cafetería, puesto que pierden minutos valiosos en sus clases.
+
+El proyecto de TECCAFT cuenta con la nueva tecnología WEB 3.0, donde a cada usuario tiene la oportunidad de ganar recompensas beneficiadoras a la hora de comprar y gracias a nuestro sistema innovador implementado. 
