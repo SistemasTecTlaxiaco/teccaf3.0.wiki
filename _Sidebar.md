@@ -1,5 +1,5 @@
 # [HOME]()
-Welcome to the Festividad3.0 wiki!
+Welcome to the Teccaf wiki!
 
 # Proyecto Final
 ----------------
