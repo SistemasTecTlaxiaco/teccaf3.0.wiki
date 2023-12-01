@@ -14,7 +14,7 @@ Welcome to the Teccaf wiki!
 ## [9. Modelo de Negocios en Canvas](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Modelo-de-negocio-en-canva)
 ## [10. Objetivos del sistema]()
 ## [11. Contrato de Lanzamiento de Equipo de Desarrollo]()
-## [12. Catálogo de requisitos del sistema]()
+## [12. Catálogo de requisitos del sisthttps://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Objetivo-del-sistemaema]()
 ## [13. Requisitos de almacenamiento de información](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Requisito-de-informaci%C3%B3n-de-almacenamiento)
 ## [14. Requisitos funcionales](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Requisitos-funcionales)
 ## [15. Diagrama de caso de uso]()
