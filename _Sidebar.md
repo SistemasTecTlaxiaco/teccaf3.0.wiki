@@ -12,7 +12,7 @@ Welcome to the Teccaf wiki!
 ## [7. Participantes del proyecto ](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Participantes-del-proyecto)
 ## [8. Descripción del sistema actual](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Descripci%C3%B3n-del-sistema-actual)
 ## [9. Modelo de Negocios en Canvas](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Modelo-de-negocio-en-canva)
-## [10. Objetivos del sistema]()
+## [10. Objetivos del sistema](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Objetivo-del-sistema)
 ## [11. Contrato de Lanzamiento de Equipo de Desarrollo]()
 ## [12. Catálogo de requisitos del sisthttps://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Objetivo-del-sistemaema]()
 ## [13. Requisitos de almacenamiento de información](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Requisito-de-informaci%C3%B3n-de-almacenamiento)
