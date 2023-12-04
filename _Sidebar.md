@@ -27,7 +27,7 @@ Welcome to the Teccaf wiki!
 ## [22. Tareas del Plan de Calidad]()
 ## [23. Costos de desarrollo de proyecto]()
 ## [24. Rol y perfil del equipo de desarrollo](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Rol-de-Perfil-del-equipo-de-Desarrollo)
-## [25. Diagrama de clases]()
+## [25. Diagrama de clases](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Diagrama-de-clases)
 ## [26. Repositorio de desarrollo]()
 ## [27. Metodología de desarrollo]()
 ## [28. Sprint 1]()
