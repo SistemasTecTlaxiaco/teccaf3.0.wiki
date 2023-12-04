@@ -17,7 +17,7 @@ Welcome to the Teccaf wiki!
 ## [12. Catálogo de requisito](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Cat%C3%A1logo-de-requisitos)
 ## [13. Requisitos de almacenamiento de información](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Requisito-de-informaci%C3%B3n-de-almacenamiento)
 ## [14. Requisitos funcionales](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Requisitos-funcionales)
-## [15. Diagrama de caso de uso]()
+## [15. Diagrama de caso de uso](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Diagrama-de-casos-de-uso)
 ## [16. Definición de actores]()
 ## [17. Casos de uso del sistema](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Casos-de-uso)
 ## [18. Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Requisitos-no-funcionales)
