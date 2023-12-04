@@ -1,0 +1,7 @@
+Scrum es un marco de trabajo ágil a través del cual las personas pueden abordar problemas complejos adaptativos a la vez que se entregan productos de forma eficiente y creativa con el máximo valor. Así, Scrum es una metodología que ayuda a los equipos a colaborar y realizar un trabajo de alto impacto. La metodología Scrum proporciona un plan de valores, roles y pautas para ayudar a tu equipo a concentrarse en la iteración y la mejora continua en proyectos complejos. Por otra parte, deberás saber que en Scrum se trabaja con equipos pequeños multidisciplinares en ciclos iterativos centrados en el cliente y se crea un producto de forma incremental.
+
+![image](https://github.com/SistemasTecTlaxiaco/teccaf3.0/assets/71907723/f0c37aa7-58dc-41e9-8adf-3f1365c00e42)
+
+
+# Usos de Scrum
+Ya sabes lo que es Scrum pero tal vez te estés preguntando si es útil para tu empresa o no. Inicialmente, la metodología Scrum fue concebida para el desarrollo de software en entornos complejos. Al funcionar tan bien en este tipo de entornos su uso se extendió a otros tipos de entornos e industrias. Así, hoy Scrum es una metodología utilizada en escuelas, gobiernos, equipos de Marketing porque ha demostrado ser una gran herramienta para gestionar la complejidad.
