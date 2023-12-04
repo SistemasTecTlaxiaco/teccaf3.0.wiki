@@ -19,7 +19,7 @@ Welcome to the Teccaf wiki!
 ## [14. Requisitos funcionales](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Requisitos-funcionales)
 ## [15. Diagrama de caso de uso]()
 ## [16. Definición de actores]()
-## [17. Casos de uso del sistema]()
+## [17. Casos de uso del sistema](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Casos-de-uso)
 ## [18. Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Requisitos-no-funcionales)
 ## [19. Matriz de rastreabilidad objetivos/requisitos]()
 ## [20. RoadMap](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/RoadMap)
