@@ -29,7 +29,7 @@ Welcome to the Teccaf wiki!
 ## [24. Rol y perfil del equipo de desarrollo](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Rol-de-Perfil-del-equipo-de-Desarrollo)
 ## [25. Diagrama de clases](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Diagrama-de-clases)
 ## [26. Repositorio de desarrollo]()
-## [27. Metodología de desarrollo]()
+## [27. Metodología de desarrollo](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Metodolog%C3%ADa-de-desarrollo)
 ## [28. Sprint 1]()
 ### [Diseño, Codifica, pruebas (Qase)]()
 ## [29. Sprint 2]()
