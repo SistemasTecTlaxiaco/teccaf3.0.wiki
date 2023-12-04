@@ -23,7 +23,7 @@ Welcome to the Teccaf wiki!
 ## [18. Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Requisitos-no-funcionales)
 ## [19. Matriz de rastreabilidad objetivos/requisitos]()
 ## [20. RoadMap](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/RoadMap)
-## [21. Plan de calidad]()
+## [21. Plan de calidad](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Plan-de-calidad)
 ## [22. Tareas del Plan de Calidad]()
 ## [23. Costos de desarrollo de proyecto]()
 ## [24. Rol y perfil del equipo de desarrollo](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Rol-de-Perfil-del-equipo-de-Desarrollo)
