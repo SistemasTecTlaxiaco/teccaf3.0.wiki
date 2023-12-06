@@ -38,7 +38,7 @@ Welcome to the Teccaf wiki!
 ### [Diseño, Codifica, pruebas (Qase)](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Sprint-3)
 ## [31. Sprint 4](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Sprint-4)
 ### [Diseño, Codifica, pruebas (Qase)](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Sprint-4)
-## [32. Conclusión]()
+## [32. Conclusión](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Conclusi%C3%B3n)
 ## [33. Anexos Cierre (Acta de acuerdo de las reuniones)](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/cierre)
 ## [34. Acrónimos](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Acr%C3%B3nimos)
 
