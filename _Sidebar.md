@@ -39,6 +39,6 @@ Welcome to the Teccaf wiki!
 ## [31. Sprint 4]()
 ### [Diseño, Codifica, pruebas (Qase)]()
 ## [32. Conclusión]()
-## [33. Anexos Cierre (Acta de acuerdo de las reuniones)]()
+## [33. Anexos Cierre (Acta de acuerdo de las reuniones)](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/cierre)
 ## [34. Acrónimos]()
 
