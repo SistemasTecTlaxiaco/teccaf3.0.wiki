@@ -7,7 +7,7 @@ Welcome to the Teccaf wiki!
 ## [2. Portada ](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Portada)
 ## [3. Índice]()
 ## [4. Lista de Figuras](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Lista-de-figuras)
-## [5. Lista de Tablas]()
+## [5. Lista de Tablas](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Lista-de-tablas)
 ## [6. Introduccion](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Introduccion.)
 ## [7. Participantes del proyecto ](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Participantes-del-proyecto)
 ## [8. Descripción del sistema actual](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Descripci%C3%B3n-del-sistema-actual)
