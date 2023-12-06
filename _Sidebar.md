@@ -6,7 +6,7 @@ Welcome to the Teccaf wiki!
 ## [1. Producto DRS Inicio ](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Producto-DRS-Inicio)
 ## [2. Portada ](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Portada)
 ## [3. Índice]()
-## [4. Lista de Figuras]()
+## [4. Lista de Figuras](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Lista-de-figuras)
 ## [5. Lista de Tablas]()
 ## [6. Introduccion](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Introduccion.)
 ## [7. Participantes del proyecto ](https://github.com/SistemasTecTlaxiaco/teccaf3.0/wiki/Participantes-del-proyecto)
