@@ -1,7 +1,8 @@
+Se hace la realización de la búsqueda de platillos y usuarios 
+
 # Diseño
 
-![image](https://github.com/SistemasTecTlaxiaco/teccaf3.0/assets/71907723/ab92b84f-d6f0-429e-bbb4-9d7b05d44864)
-![image](https://github.com/SistemasTecTlaxiaco/teccaf3.0/assets/71907723/4975d480-8a89-4717-a959-72eaf44ce8a9)
+![image](https://github.com/SistemasTecTlaxiaco/teccaf3.0/assets/71907723/5fd55bd7-b3f0-468a-aa53-ed82124c9356)
 
 # Código 
 
