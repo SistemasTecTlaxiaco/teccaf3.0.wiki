@@ -115,4 +115,5 @@ Las partes contratantes, con renuncia de su propio fuero o del que pudiera corre
 Y en prueba de conformidad ambas partes firman el presente, por duplicado ejemplar y a un solo efecto en la fecha y lugar indicado.
 
 
+![WhatsApp Image 2023-12-08 at 12 31 23 PM (1)](https://github.com/SistemasTecTlaxiaco/teccaf3.0/assets/71907723/926d9861-d1f6-4451-a0f1-adef68bda0ca)
 
