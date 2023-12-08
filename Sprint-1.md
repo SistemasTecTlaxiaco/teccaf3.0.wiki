@@ -1,3 +1,5 @@
+# En el sprint 1 se realiza el diseño de la interfaz de la dapp, donde tenemos ventana donde el usuario puede visualizar apartados donde podra ingresar múltiples requisitos, como nombre, carrera, semestre y entre otros objetivos que se requiere.  
+
 # Diseño
 
 ![image](https://github.com/SistemasTecTlaxiaco/teccaf3.0/assets/71907723/090df0ca-7781-45c2-86bc-f18984f68cb1)
