@@ -11,3 +11,8 @@
 ![image](https://github.com/SistemasTecTlaxiaco/teccaf3.0/assets/71907723/a51c9599-66fd-4edb-9890-ed4a15aa971d)
 ![image](https://github.com/SistemasTecTlaxiaco/teccaf3.0/assets/71907723/23bfefe6-5e6b-49c4-8675-9a4ecf414944)
 
+# Pruebas (Qase)
+![WhatsApp Image 2023-12-08 at 2 32 49 PM](https://github.com/SistemasTecTlaxiaco/teccaf3.0/assets/71907723/a2127ca5-5c15-43f6-af4c-dac6eab7e26d)
+![WhatsApp Image 2023-12-08 at 2 32 49 PM (1)](https://github.com/SistemasTecTlaxiaco/teccaf3.0/assets/71907723/08c29406-16e9-408f-8394-50e6f5cac7e4)
+
+
