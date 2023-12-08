@@ -1,7 +1,9 @@
 # Se hace los registros, actualización y borrado de productos de la cafetería. 
 
 # Diseño 
-![WhatsApp Image 2023-12-08 at 2 30 14 PM (1)](https://github.com/SistemasTecTlaxiaco/teccaf3.0/assets/71907723/5f8c18c2-20fb-4941-9b8b-62fcd29d11e2)
+
+![image](https://github.com/SistemasTecTlaxiaco/teccaf3.0/assets/71907723/d6410a03-1de1-49db-acc7-1a762c7fdcbe)
+![image](https://github.com/SistemasTecTlaxiaco/teccaf3.0/assets/71907723/13e32f31-c83f-470a-a006-da65cb6455d3)
 
 
 # Código 
